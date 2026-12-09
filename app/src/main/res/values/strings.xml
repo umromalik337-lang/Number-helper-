@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Number Helper</string>
+    <string name="notification_channel_name">Floating Number Controls</string>
+    <string name="notification_channel_description">Keeps floating Start and Next number controls active over other apps</string>
+    <string name="notification_title_empty">Number Helper • Queue Empty</string>
+    <string name="notification_content_empty">Open app to add or generate numbers</string>
+    <string name="action_start">Start</string>
+    <string name="action_next">Next</string>
+    <string name="action_restart">Restart</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_prev">Prev</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_reset">Reset</string>
+    <string name="queue_empty_toast">Add numbers to the queue first</string>
+    <string name="no_numbers_label">No numbers</string>
+    <string name="overlay_hint_open_app">Open app to add numbers</string>
+    <string name="overlay_hint_completed">Queue complete • Tap Restart</string>
+    <string name="overlay_hint_tap_start">Tap Start to copy first number</string>
+    <string name="overlay_permission_title">Display Over Other Apps</string>
+    <string name="overlay_permission_desc">Allow Number Helper to float Start and Next controls while you work in other apps.</string>
+    <string name="overlay_permission_cta">Enable Overlay</string>
+    <string name="notif_permission_title">Background Control Notification</string>
+    <string name="notif_permission_desc">Keep quick Start, Next, and Stop controls accessible in your notification shade.</string>
+    <string name="notif_permission_cta">Allow</string>
+    <string name="launch_overlay_cta">Start Floating Controls</string>
+    <string name="stop_overlay_cta">Stop Floating Controls</string>
+    <string name="add_numbers_title">Add or Paste Numbers</string>
+    <string name="sequence_generator_title">Sequence Generator</string>
+    <string name="automation_settings_title">Automation Settings</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Number Helper",
+  "description": "Floating overlay controls and smart number queue automation for fast sequential copying across any app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
